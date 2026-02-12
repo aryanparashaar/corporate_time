@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  body {
+  height: 100vh;
+  margin: 0;
+  background: url("./assets/background.png") center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+}
+
+.container {
+  text-align: center;
+  position: relative;
+  margin-top: 21%;
+  z-index: 1;
+}
+
+.bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("./assets/background.png") center / cover no-repeat;
+  z-index: -1;
+}
+
+h1 {
+  color: #870808;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.btn-wrapper {
+  position: relative;
+  width: 320px;
+  height: 120px;
+  margin: auto;
+}
+
+button {
+  position: absolute;
+  padding: 12px 26px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#yes {
+  left: 0;
+  background: #4caf50;
+  color: white;
+}
+
+#no {
+  right: 0;
+  background: #f44336;
+  color: white;
+}
+#no-label {
+  position: absolute;
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  pointer-events: none; /* So it doesn't block the mouse */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+/* ================= HEART BACKGROUND ================= */
+
+/* .bg-hearts {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* background-color: #ffffff; */
+  /* overflow: hidden; */ */
+/* } */
+
+/* individual hearts */
+.bg-hearts::before,
+.bg-hearts::after {
+  content: "♡ ♡ ♡ ♡ ♡ ♡ ♡ ♡";
+  position: absolute;
+  top: -10%;
+  left: 5%;
+  font-size: 120px;
+  color: rgba(239, 68, 68, 0.18); /* soft red outline */
+  letter-spacing: 120px;
+  animation: floatHearts 12s linear infinite;
+}
+
+.bg-hearts::after {
+  left: 15%;
+  font-size: 80px;
+  opacity: 0.12;
+  animation-duration: 18s;
+}
+
+/* animation */
+@keyframes floatHearts {
+  from {
+    transform: translateY(-20%);
+  }
+  to {
+    transform: translateY(120%);
+  }
+}
